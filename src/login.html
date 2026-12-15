@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | MatiExplore</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>MatiExplore</h1>
+    <nav>
+      <a href="index.html">Destinations</a>
+      <a href="reservation-form.html">Reservations</a>
+      <a href="login.html">Log in / Register</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Log in</h2>
+      <form id="login-form" novalidate>
+        <label for="login-email">Email</label>
+        <input id="login-email" name="email" type="email">
+        <p class="error" data-error="email"></p>
+        <label for="login-password">Password</label>
+        <input id="login-password" name="password" type="password">
+        <p class="error" data-error="password"></p>
+        <button type="submit">Log in</button>
+        <p class="message" role="status"></p>
+      </form>
+    </section>
+    <section>
+      <h2>Register</h2>
+      <form id="register-form" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name">
+        <p class="error" data-error="name"></p>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email">
+        <p class="error" data-error="email"></p>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password">
+        <p class="error" data-error="password"></p>
+        <button type="submit">Register</button>
+        <p class="message" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

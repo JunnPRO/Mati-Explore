@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Destinations | MatiExplore</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>MatiExplore</h1>
+    <nav>
+      <a href="index.html">Destinations</a>
+      <a href="reservation-form.html">Reservations</a>
+      <a href="login.html">Log in / Register</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <img src="media/hero.webp" alt="Illustration of a sunny beach in Mati City" width="960" height="360">
+      <h2>Discover Mati</h2>
+      <video controls width="480">
+        <source src="media/guide.mp4" type="video/mp4">
+        <track kind="captions" src="media/guide.vtt" srclang="en" label="English" default>
+      </video>
+    </section>
+    <section>
+      <h2>Destinations</h2>
+      <label for="search">Search</label>
+      <input id="search" type="search" placeholder="Type a name or category">
+      <div id="destination-list" class="grid"></div>
+    </section>
+  </main>
+  <script type="module" src="js/list.js"></script>
+</body>
+</html>
