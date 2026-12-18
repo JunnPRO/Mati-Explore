@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>MatiExplore — Mati City Tourism &amp; Accommodation Reservations</title>
+  <meta name="description" content="Official local tourism information and reservation platform for Mati City, Davao Oriental. Explore destinations, interactive maps, itineraries, and approved local stays." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="icon" type="image/png" href="/assets/images/logo.png" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="topbar" role="banner">
+    <div class="container topbar-inner">
+      <a href="#dashboard" class="brand" data-route="dashboard">
+        <img src="/assets/images/logo.png" alt="MatiExplore Logo" class="brand-logo" />
+        <span class="brand-text">
+          <strong>MatiExplore</strong>
+          <small>Mati City, Davao Oriental</small>
+        </span>
+      </a>
+
+      <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false">
+        &#9776;
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+        <a href="#dashboard" data-route="dashboard" class="nav-link">Home</a>
+        <a href="#destinations" data-route="destinations" class="nav-link">Destinations</a>
+        <a href="#map" data-route="map" class="nav-link">Map</a>
+        <a href="#reservations" data-route="reservations" class="nav-link">Accommodations</a>
+        <a href="#itinerary" data-route="itinerary" class="nav-link nav-tourist-only hidden">Itinerary</a>
+        <a href="#reviews" data-route="reviews" class="nav-link">Reviews</a>
+        <a href="#owner" data-route="owner" class="nav-link nav-role-purple nav-owner-only hidden">Owner Studio</a>
+        <a href="#admin" data-route="admin" class="nav-link nav-role-purple nav-admin-only hidden">Admin Console</a>
+        <a href="#notifications" data-route="notifications" class="nav-link nav-auth-only hidden" id="nav-notifications">
+          Alerts <span id="nav-unread-badge" class="badge-unread hidden">0</span>
+        </a>
+        <a href="#auth" data-route="auth" class="nav-link nav-cta" id="nav-auth-link">Sign In</a>
+        <button type="button" id="nav-logout-btn" class="nav-link nav-logout nav-auth-only hidden">Sign Out</button>
+      </nav>
+    </div>
+  </header>
+
+  <div id="session-strip" class="session-strip hidden" aria-live="polite"></div>
+
+  <main id="main-content" class="container main-content" role="main" tabindex="-1">
+    <div class="loading-state">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>Loading MatiExplore...</p>
+    </div>
+  </main>
+
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modal-title">Details</h3>
+        <button type="button" id="modal-close-btn" class="btn-icon" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#fff;font-size:1rem;">MatiExplore</strong>
+        <span style="color:#7DD3FC;margin-left:0.4rem;">Mati City Local Tourism Information &amp; Reservation System</span>
+        <p class="footer-note">Version 1.0 • Pay directly at verified properties • Compliant with the Philippine Data Privacy Act of 2012 (RA 10173)</p>
+      </div>
+      <div class="footer-links">
+        <a href="#privacy" id="footer-privacy-link">Data Privacy Notice</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#map">Interactive Map</a>
+        <a href="#reservations">Accommodations</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
