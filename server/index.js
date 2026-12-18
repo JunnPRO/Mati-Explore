@@ -7,7 +7,6 @@ const { initDatabase, getEngineName } = require('./config/db');
 const { seedDatabase } = require('../database/seed');
 const { apiLimiter } = require('./middleware/rateLimiter');
 const { startScheduler } = require('./services/schedulerService');
-
 const authRoutes = require('./routes/auth');
 const dashboardRoutes = require('./routes/dashboard');
 const destinationRoutes = require('./routes/destinations');
