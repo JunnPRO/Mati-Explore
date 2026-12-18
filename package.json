@@ -1,0 +1,43 @@
+{
+  "name": "matiexplore",
+  "version": "1.0.0",
+  "description": "MatiExplore: Local Tourism Information and Reservation System for Mati City, Davao Oriental (ITPFE 1 Final Project)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node database/seed.js",
+    "test": "node --test tests/pureLogic.test.mjs"
+  },
+  "keywords": [
+    "mati-city",
+    "tourism",
+    "reservation",
+    "express",
+    "mvc",
+    "itpfe1"
+  ],
+  "authors": [
+    "Junnuryn Mannuel",
+    "Ryan Jhay Lagno",
+    "Maykyla Villamero",
+    "Mark Bryan Aguimod"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "express-rate-limit": "^7.4.1",
+    "helmet": "^7.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.15",
+    "pg": "^8.13.1",
+    "sql.js": "^1.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
